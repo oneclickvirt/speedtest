@@ -400,6 +400,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-23389",
+    "name": "Bracknell",
+    "host": "speedtest-bracknell.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-bracknell.vodafone.co.uk:8080/speedtest/upload.php",
+    "provider": "Vodafone UK",
+    "country": "United Kingdom",
+    "city": "Bracknell",
+    "availability": "candidate"
+  },
+  {
     "id": "global-23467",
     "name": "Singapore",
     "host": "speedtest-sg.iconpln.net.id.prod.hosts.ooklaserver.net:8080",
@@ -750,6 +760,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-36834",
+    "name": "São Paulo",
+    "host": "ookla.fibrativainternet.com.br.prod.hosts.ooklaserver.net:8080",
+    "url": "http://ookla.fibrativainternet.com.br:8080/speedtest/upload.php",
+    "provider": "FibrAtiva",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-37328",
     "name": "São Paulo",
     "host": "ookla.thmtc.com.br:8080",
@@ -777,6 +797,16 @@
     "provider": "Syntura Group Ltd",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-37663",
+    "name": "São Paulo",
+    "host": "teste.surubiminternet.com.br:8080",
+    "url": "http://teste.surubiminternet.com.br:8080/speedtest/upload.php",
+    "provider": "Surubim Internet",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -837,16 +867,6 @@
     "provider": "Voneus Limited",
     "country": "United Kingdom",
     "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-39101",
-    "name": "São Paulo",
-    "host": "sp.restartytech.net.br:8080",
-    "url": "http://sp.restartytech.net.br:8080/speedtest/upload.php",
-    "provider": "Restarty Tech Internet",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1095,16 +1115,6 @@
     "host": "speedtest.wnettfibra.com.br:8080",
     "url": "http://speedtest.wnettfibra.com.br:8080/speedtest/upload.php",
     "provider": "Wnett Fibra",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-45578",
-    "name": "São Paulo",
-    "host": "test.3wacces.com.br:8080",
-    "url": "http://test.3wacces.com.br:8080/speedtest/upload.php",
-    "provider": "3Wacces",
     "country": "Brazil",
     "city": "São Paulo",
     "availability": "candidate"
