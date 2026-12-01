@@ -740,16 +740,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-35666",
-    "name": "London",
-    "host": "speedtest.voip-unlimited.net:8080",
-    "url": "http://speedtest.voip-unlimited.net:8080/speedtest/upload.php",
-    "provider": "Voip-Unlimited",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
     "id": "global-36834",
     "name": "São Paulo",
     "host": "ookla.fibrativainternet.com.br.prod.hosts.ooklaserver.net:8080",
@@ -1227,16 +1217,6 @@
     "provider": "kdatacenter.com",
     "country": "South Korea",
     "city": "Seoul",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-48434",
-    "name": "London",
-    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
-    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
-    "provider": "Angola Cables",
-    "country": "United Kingdom",
-    "city": "London",
     "availability": "candidate"
   },
   {
@@ -1947,16 +1927,6 @@
     "provider": "Real World",
     "country": "Australia",
     "city": "Sydney",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-63503",
-    "name": "London",
-    "host": "speedtest.absolutevalidation.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.absolutevalidation.com:8080/speedtest/upload.php",
-    "provider": "Absolute Validation Ltd",
-    "country": "United Kingdom",
-    "city": "London",
     "availability": "candidate"
   },
   {
