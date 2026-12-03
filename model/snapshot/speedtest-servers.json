@@ -290,16 +290,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-18031",
-    "name": "Johor Bahru",
-    "host": "speedtest-jb.tm.com.my.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest-jb.tm.com.my:8080/speedtest/upload.php",
-    "provider": "Telekom Malaysia Berhad",
-    "country": "Malaysia",
-    "city": "Johor Bahru",
-    "availability": "candidate"
-  },
-  {
     "id": "global-18103",
     "name": "São Paulo",
     "host": "spd5.claro.com.br:8080",
@@ -1207,16 +1197,6 @@
     "provider": "Orbital Net",
     "country": "United Kingdom",
     "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-48402",
-    "name": "Seoul",
-    "host": "speedtest.kdatacenter.com:8080",
-    "url": "http://speedtest.kdatacenter.com:8080/speedtest/upload.php",
-    "provider": "kdatacenter.com",
-    "country": "South Korea",
-    "city": "Seoul",
     "availability": "candidate"
   },
   {
@@ -2240,16 +2220,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-70522",
-    "name": "Guildford",
-    "host": "speedtest.networks.bt.com:8080",
-    "url": "http://speedtest.networks.bt.com:8080/speedtest/upload.php",
-    "provider": "BT PLC",
-    "country": "United Kingdom",
-    "city": "Guildford",
-    "availability": "candidate"
-  },
-  {
     "id": "global-70553",
     "name": "São Paulo",
     "host": "speed-sp.mcdtelecom.com.br:8080",
@@ -2340,16 +2310,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-72004",
-    "name": "London",
-    "host": "speedtest2.networks.bt.com:8080",
-    "url": "http://speedtest2.networks.bt.com:8080/speedtest/upload.php",
-    "provider": "BT PLC",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
     "id": "global-72200",
     "name": "São Paulo",
     "host": "stmc.pongar.com.br:8080",
@@ -2427,6 +2387,16 @@
     "provider": "Optinet U.K. Ltd",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-73226",
+    "name": "Seoul",
+    "host": "seoul.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
+    "url": "http://seoul.speedtest.gslnetworks.com:8080/speedtest/upload.php",
+    "provider": "GSL Networks",
+    "country": "South Korea",
+    "city": "Seoul",
     "availability": "candidate"
   },
   {
@@ -2835,6 +2805,16 @@
     "host": "lhr.speedtest.rustbanned.net:8080",
     "url": "http://lhr.speedtest.rustbanned.net:8080/speedtest/upload.php",
     "provider": "RustBanned.net",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-77178",
+    "name": "London",
+    "host": "speedtest.lilypawdigital.net:8080",
+    "url": "http://speedtest.lilypawdigital.net:8080/speedtest/upload.php",
+    "provider": "Lily Paw Digital",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
