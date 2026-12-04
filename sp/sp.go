@@ -163,6 +163,9 @@ func parseOfficialNearbyMeasurement(output string) (nearbyMeasurement, bool) {
 		value = strings.TrimSpace(strings.SplitN(value, "(", 2)[0])
 		switch {
 		case strings.Contains(key, "Idle Latency"):
+			if duration, err := time.ParseDuration(strings.Join(strings.Fields(value), "")); err == nil {
+				value = formatLatency(duration)
+			}
 			measurement.Latency = value
 		case strings.Contains(key, "Download"):
 			measurement.Download = value
@@ -675,7 +678,7 @@ func nearbySpeedTestWithNetworkContextTo(ctx context.Context, writer io.Writer, 
 		writeNearbyMeasurement(writer, nearbyMeasurement{
 			Upload:     formatMbps(nearbyServer.ULSpeed.Mbps()),
 			Download:   formatMbps(nearbyServer.DLSpeed.Mbps()),
-			Latency:    nearbyServer.Latency.String(),
+			Latency:    formatLatency(nearbyServer.Latency),
 			PacketLoss: packetLossText,
 		})
 		if nearbyServer.Context != nil {
@@ -925,7 +928,7 @@ func customTargetsSpeedTestWithClientContextToWithPreloadedTargets(ctx context.C
 		}
 		fmt.Fprint(writer, formatString(formatMbps(server.ULSpeed.Mbps()), 16))
 		fmt.Fprint(writer, formatString(formatMbps(server.DLSpeed.Mbps()), 16))
-		fmt.Fprint(writer, formatString(server.Latency.String(), 16))
+		fmt.Fprint(writer, formatString(formatLatency(server.Latency), 16))
 		fmt.Fprint(writer, formatString(PacketLoss, 16))
 		fmt.Fprintln(writer)
 		completed++

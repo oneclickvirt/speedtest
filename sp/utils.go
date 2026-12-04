@@ -702,6 +702,10 @@ func formatMbps(value float64) string {
 	return fmt.Sprintf("%.2f Mbps", math.Round((value+1e-9)*100)/100)
 }
 
+func formatLatency(value time.Duration) string {
+	return fmt.Sprintf("%.2f ms", float64(value)/float64(time.Millisecond))
+}
+
 func ShowHead(language string) {
 	ShowHeadTo(io.Writer(os.Stdout), language)
 }

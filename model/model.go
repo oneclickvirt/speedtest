@@ -1,6 +1,6 @@
 package model
 
-const SpeedTestVersion = "v0.0.37"
+const SpeedTestVersion = "v0.0.38"
 
 var EnableLoger = false
 var (

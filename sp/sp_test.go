@@ -6,6 +6,7 @@ import (
 	"errors"
 	"strings"
 	"testing"
+	"time"
 
 	showwinspeedtest "github.com/showwin/speedtest-go/speedtest"
 )
@@ -15,6 +16,40 @@ const officialFixtureWithoutPacketLoss = `
        Download:   932.37 Mbps (data used: 1.0 GB)
          Upload:    68.46 Mbps (data used: 100 MB)
 `
+
+func TestFormatLatency(t *testing.T) {
+	tests := []struct {
+		latency time.Duration
+		want    string
+	}{
+		{1707577 * time.Nanosecond, "1.71 ms"},
+		{105133251 * time.Nanosecond, "105.13 ms"},
+		{105929031 * time.Nanosecond, "105.93 ms"},
+		{127 * time.Microsecond, "0.13 ms"},
+		{1251*time.Microsecond + time.Second, "1001.25 ms"},
+		{2 * time.Millisecond, "2.00 ms"},
+	}
+	for _, tt := range tests {
+		if got := formatLatency(tt.latency); got != tt.want {
+			t.Errorf("formatLatency(%v) = %q, want %q", tt.latency, got, tt.want)
+		}
+	}
+}
+
+func TestParseOfficialNearbyMeasurementFormatsLatency(t *testing.T) {
+	for input, want := range map[string]string{
+		"105.929031ms": "105.93 ms",
+		"1.2 ms":       "1.20 ms",
+		"1250 µs":      "1.25 ms",
+		"N/A":          "N/A",
+	} {
+		output := strings.Replace(officialFixtureWithoutPacketLoss, "9.25 ms", input, 1)
+		measurement, ok := parseOfficialNearbyMeasurement(output)
+		if !ok || measurement.Latency != want {
+			t.Errorf("parsed latency %q = %q (valid=%v), want %q", input, measurement.Latency, ok, want)
+		}
+	}
+}
 
 func TestParseOfficialNearbyMeasurementAllowsMissingPacketLoss(t *testing.T) {
 	measurement, ok := parseOfficialNearbyMeasurement(officialFixtureWithoutPacketLoss)
