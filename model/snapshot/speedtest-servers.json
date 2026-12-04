@@ -260,16 +260,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-16322",
-    "name": "São Paulo",
-    "host": "velocimetro-spo.virtua.com.br.prod.hosts.ooklaserver.net:8080",
-    "url": "http://velocimetro-spo.virtua.com.br:8080/speedtest/upload.php",
-    "provider": "Claro Fibra - SPO",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-17058",
     "name": "Osaka",
     "host": "osaka.host.speedtest.net.prod.hosts.ooklaserver.net:8080",
@@ -760,13 +750,13 @@
     "availability": "candidate"
   },
   {
-    "id": "global-37663",
-    "name": "São Paulo",
-    "host": "teste.surubiminternet.com.br:8080",
-    "url": "http://teste.surubiminternet.com.br:8080/speedtest/upload.php",
-    "provider": "Surubim Internet",
-    "country": "Brazil",
-    "city": "São Paulo",
+    "id": "global-37540",
+    "name": "London",
+    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
+    "provider": "Syntura Group Ltd",
+    "country": "United Kingdom",
+    "city": "London",
     "availability": "candidate"
   },
   {
@@ -827,6 +817,16 @@
     "provider": "Voneus Limited",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-39101",
+    "name": "São Paulo",
+    "host": "sp.restartytech.net.br:8080",
+    "url": "http://sp.restartytech.net.br:8080/speedtest/upload.php",
+    "provider": "Restarty Tech Internet",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -917,6 +917,16 @@
     "provider": "Zen Internet",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-41240",
+    "name": "São Paulo",
+    "host": "speedtest.everestridge.com.br:8080",
+    "url": "http://speedtest.everestridge.com.br:8080/speedtest/upload.php",
+    "provider": "EverestRidge",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1195,6 +1205,26 @@
     "host": "speedtestlon.orbital.net.prod.hosts.ooklaserver.net:8080",
     "url": "http://speedtestlon.orbital.net:8080/speedtest/upload.php",
     "provider": "Orbital Net",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-48402",
+    "name": "Seoul",
+    "host": "speedtest.kdatacenter.com:8080",
+    "url": "http://speedtest.kdatacenter.com:8080/speedtest/upload.php",
+    "provider": "kdatacenter.com",
+    "country": "South Korea",
+    "city": "Seoul",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-48434",
+    "name": "London",
+    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
+    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
+    "provider": "Angola Cables",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
@@ -1507,16 +1537,6 @@
     "provider": "FÊNIX BRASIL TELECOMUNICAÇÕES EIRELI",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-56066",
-    "name": "Singapore",
-    "host": "speedtest.herza.cloud:8080",
-    "url": "http://speedtest.herza.cloud:8080/speedtest/upload.php",
-    "provider": "PT Herza Digital Indonesia",
-    "country": "Singapore",
-    "city": "Singapore",
     "availability": "candidate"
   },
   {
@@ -2220,6 +2240,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-70522",
+    "name": "Guildford",
+    "host": "speedtest.networks.bt.com:8080",
+    "url": "http://speedtest.networks.bt.com:8080/speedtest/upload.php",
+    "provider": "BT PLC",
+    "country": "United Kingdom",
+    "city": "Guildford",
+    "availability": "candidate"
+  },
+  {
     "id": "global-70553",
     "name": "São Paulo",
     "host": "speed-sp.mcdtelecom.com.br:8080",
@@ -2310,6 +2340,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-72004",
+    "name": "London",
+    "host": "speedtest2.networks.bt.com:8080",
+    "url": "http://speedtest2.networks.bt.com:8080/speedtest/upload.php",
+    "provider": "BT PLC",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
     "id": "global-72200",
     "name": "São Paulo",
     "host": "stmc.pongar.com.br:8080",
@@ -2377,26 +2417,6 @@
     "provider": "Swap Telecom",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-73182",
-    "name": "London",
-    "host": "speedtestvol.optinet.co.uk:8080",
-    "url": "http://speedtestvol.optinet.co.uk:8080/speedtest/upload.php",
-    "provider": "Optinet U.K. Ltd",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-73226",
-    "name": "Seoul",
-    "host": "seoul.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://seoul.speedtest.gslnetworks.com:8080/speedtest/upload.php",
-    "provider": "GSL Networks",
-    "country": "South Korea",
-    "city": "Seoul",
     "availability": "candidate"
   },
   {
@@ -2805,6 +2825,16 @@
     "host": "lhr.speedtest.rustbanned.net:8080",
     "url": "http://lhr.speedtest.rustbanned.net:8080/speedtest/upload.php",
     "provider": "RustBanned.net",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-77123",
+    "name": "London",
+    "host": "lon-rtr1.guwin.us:8080",
+    "url": "http://lon-rtr1.guwin.us:8080/speedtest/upload.php",
+    "provider": "Guwin Universal Services LLC",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
