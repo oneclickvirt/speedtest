@@ -260,6 +260,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-16322",
+    "name": "São Paulo",
+    "host": "velocimetro-spo.virtua.com.br.prod.hosts.ooklaserver.net:8080",
+    "url": "http://velocimetro-spo.virtua.com.br:8080/speedtest/upload.php",
+    "provider": "Claro Fibra - SPO",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-17058",
     "name": "Osaka",
     "host": "osaka.host.speedtest.net.prod.hosts.ooklaserver.net:8080",
@@ -377,6 +387,16 @@
     "provider": "Yes Fibra Telecom",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-23389",
+    "name": "Bracknell",
+    "host": "speedtest-bracknell.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-bracknell.vodafone.co.uk:8080/speedtest/upload.php",
+    "provider": "Vodafone UK",
+    "country": "United Kingdom",
+    "city": "Bracknell",
     "availability": "candidate"
   },
   {
@@ -750,16 +770,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-37540",
-    "name": "London",
-    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
-    "provider": "Syntura Group Ltd",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
     "id": "global-37721",
     "name": "London",
     "host": "speedtest.brightstar.cloud.prod.hosts.ooklaserver.net:8080",
@@ -920,16 +930,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-41240",
-    "name": "São Paulo",
-    "host": "speedtest.everestridge.com.br:8080",
-    "url": "http://speedtest.everestridge.com.br:8080/speedtest/upload.php",
-    "provider": "EverestRidge",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-41358",
     "name": "Singapore",
     "host": "sin.speedtest.contabo.net:8080",
@@ -967,16 +967,6 @@
     "provider": "PT XLSMART Telecom Sejahtera",
     "country": "Singapore",
     "city": "Singapore",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-43044",
-    "name": "São Paulo",
-    "host": "speedtestspo.telium.com.br:8080",
-    "url": "http://speedtestspo.telium.com.br:8080/speedtest/upload.php",
-    "provider": "Telium Network",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1140,6 +1130,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-46484",
+    "name": "São Paulo",
+    "host": "speedtest.visionetfibra.com.br:8080",
+    "url": "http://speedtest.visionetfibra.com.br:8080/speedtest/upload.php",
+    "provider": "Visionet Fibra",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-46737",
     "name": "London",
     "host": "st2.octopustelecom.co.uk.prod.hosts.ooklaserver.net:8080",
@@ -1217,16 +1217,6 @@
     "provider": "kdatacenter.com",
     "country": "South Korea",
     "city": "Seoul",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-48434",
-    "name": "London",
-    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
-    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
-    "provider": "Angola Cables",
-    "country": "United Kingdom",
-    "city": "London",
     "availability": "candidate"
   },
   {
@@ -1537,6 +1527,16 @@
     "provider": "FÊNIX BRASIL TELECOMUNICAÇÕES EIRELI",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-56066",
+    "name": "Singapore",
+    "host": "speedtest.herza.cloud:8080",
+    "url": "http://speedtest.herza.cloud:8080/speedtest/upload.php",
+    "provider": "PT Herza Digital Indonesia",
+    "country": "Singapore",
+    "city": "Singapore",
     "availability": "candidate"
   },
   {
