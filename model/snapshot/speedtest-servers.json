@@ -770,6 +770,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-37663",
+    "name": "São Paulo",
+    "host": "teste.surubiminternet.com.br:8080",
+    "url": "http://teste.surubiminternet.com.br:8080/speedtest/upload.php",
+    "provider": "Surubim Internet",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-37721",
     "name": "London",
     "host": "speedtest.brightstar.cloud.prod.hosts.ooklaserver.net:8080",
@@ -930,6 +940,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-41240",
+    "name": "São Paulo",
+    "host": "speedtest.everestridge.com.br:8080",
+    "url": "http://speedtest.everestridge.com.br:8080/speedtest/upload.php",
+    "provider": "EverestRidge",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-41358",
     "name": "Singapore",
     "host": "sin.speedtest.contabo.net:8080",
@@ -995,16 +1015,6 @@
     "host": "speedtest.conectagold.com.br.prod.hosts.ooklaserver.net:8080",
     "url": "http://speedtest.conectagold.com.br:8080/speedtest/upload.php",
     "provider": "Conecta Gold",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-44371",
-    "name": "São Paulo",
-    "host": "teste.redeconectatelecom.com:8080",
-    "url": "http://teste.redeconectatelecom.com:8080/speedtest/upload.php",
-    "provider": "REDE CONECTA TELECOM",
     "country": "Brazil",
     "city": "São Paulo",
     "availability": "candidate"
@@ -1305,16 +1315,6 @@
     "host": "jp-nperf.verizon.net.prod.hosts.ooklaserver.net:8080",
     "url": "http://jp-nperf.verizon.net:8080/speedtest/upload.php",
     "provider": "Verizon",
-    "country": "Japan",
-    "city": "Tokyo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-50686",
-    "name": "Tokyo",
-    "host": "ty8.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://ty8.speedtest.gslnetworks.com:8080/speedtest/upload.php",
-    "provider": "GSL Networks",
     "country": "Japan",
     "city": "Tokyo",
     "availability": "candidate"
@@ -1747,16 +1747,6 @@
     "provider": "サーバーならDDPS.jp",
     "country": "Japan",
     "city": "Tokyo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-60826",
-    "name": "São Paulo",
-    "host": "fast.starfiber.com.br:8080",
-    "url": "http://fast.starfiber.com.br:8080/speedtest/upload.php",
-    "provider": "Star Fiber",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -2320,6 +2310,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-71354",
+    "name": "London",
+    "host": "speedtest.as212683.net.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest.as212683.net:8080/speedtest/upload.php",
+    "provider": "Olilo",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
     "id": "global-71674",
     "name": "São Paulo",
     "host": "stmc.novanetworktelecom.com.br:8080",
@@ -2417,6 +2417,26 @@
     "provider": "Swap Telecom",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-73182",
+    "name": "London",
+    "host": "speedtestvol.optinet.co.uk:8080",
+    "url": "http://speedtestvol.optinet.co.uk:8080/speedtest/upload.php",
+    "provider": "Optinet U.K. Ltd",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-73226",
+    "name": "Seoul",
+    "host": "seoul.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
+    "url": "http://seoul.speedtest.gslnetworks.com:8080/speedtest/upload.php",
+    "provider": "GSL Networks",
+    "country": "South Korea",
+    "city": "Seoul",
     "availability": "candidate"
   },
   {
@@ -2835,16 +2855,6 @@
     "host": "lon-rtr1.guwin.us:8080",
     "url": "http://lon-rtr1.guwin.us:8080/speedtest/upload.php",
     "provider": "Guwin Universal Services LLC",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-77178",
-    "name": "London",
-    "host": "speedtest.lilypawdigital.net:8080",
-    "url": "http://speedtest.lilypawdigital.net:8080/speedtest/upload.php",
-    "provider": "Lily Paw Digital",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
