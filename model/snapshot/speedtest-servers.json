@@ -320,16 +320,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-18348",
-    "name": "São Paulo",
-    "host": "stmc.ipconectelecom.com.br:8080",
-    "url": "http://stmc.ipconectelecom.com.br:8080/speedtest/upload.php",
-    "provider": "Ipconect Telecom",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-18713",
     "name": "Chatswood",
     "host": "cha1.speedtest.telstra.net:8080",
@@ -397,16 +387,6 @@
     "provider": "Yes Fibra Telecom",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-23389",
-    "name": "Bracknell",
-    "host": "speedtest-bracknell.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest-bracknell.vodafone.co.uk:8080/speedtest/upload.php",
-    "provider": "Vodafone UK",
-    "country": "United Kingdom",
-    "city": "Bracknell",
     "availability": "candidate"
   },
   {
@@ -790,16 +770,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-37663",
-    "name": "São Paulo",
-    "host": "teste.surubiminternet.com.br:8080",
-    "url": "http://teste.surubiminternet.com.br:8080/speedtest/upload.php",
-    "provider": "Surubim Internet",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-37721",
     "name": "London",
     "host": "speedtest.brightstar.cloud.prod.hosts.ooklaserver.net:8080",
@@ -857,6 +827,16 @@
     "provider": "Voneus Limited",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-39101",
+    "name": "São Paulo",
+    "host": "sp.restartytech.net.br:8080",
+    "url": "http://sp.restartytech.net.br:8080/speedtest/upload.php",
+    "provider": "Restarty Tech Internet",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -947,6 +927,16 @@
     "provider": "Zen Internet",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-41240",
+    "name": "São Paulo",
+    "host": "speedtest.everestridge.com.br:8080",
+    "url": "http://speedtest.everestridge.com.br:8080/speedtest/upload.php",
+    "provider": "EverestRidge",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1350,6 +1340,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-51905",
+    "name": "São Paulo",
+    "host": "velocimetro.kfinternet.com.br:8080",
+    "url": "http://velocimetro.kfinternet.com.br:8080/speedtest/upload.php",
+    "provider": "KF Telecom",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-52293",
     "name": "Batam",
     "host": "speedtest15.lintas.net.id.prod.hosts.ooklaserver.net:8080",
@@ -1647,6 +1647,16 @@
     "provider": "x99.cloud",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-58437",
+    "name": "Sydney",
+    "host": "speedtest01.syd1.spintel.net.au.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest01.syd1.spintel.net.au:8080/speedtest/upload.php",
+    "provider": "Spintel",
+    "country": "Australia",
+    "city": "Sydney",
     "availability": "candidate"
   },
   {
@@ -2450,16 +2460,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-73264",
-    "name": "London",
-    "host": "ookla-london3.tropicalhosting.net:8080",
-    "url": "http://ookla-london3.tropicalhosting.net:8080/speedtest/upload.php",
-    "provider": "Tropical Hosting",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
     "id": "global-73315",
     "name": "London",
     "host": "speedtest-lon.krystal.uk.prod.hosts.ooklaserver.net:8080",
@@ -2757,16 +2757,6 @@
     "provider": "AIXXYCODE.ID",
     "country": "Singapore",
     "city": "Singapore",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-76227",
-    "name": "São Paulo",
-    "host": "stmc.fibra100.com.br:8080",
-    "url": "http://stmc.fibra100.com.br:8080/speedtest/upload.php",
-    "provider": "Fibra100 Telecom",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
