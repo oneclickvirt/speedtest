@@ -330,16 +330,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-19721",
-    "name": "São Paulo",
-    "host": "speedtest.sothis.com.br:8080",
-    "url": "http://speedtest.sothis.com.br:8080/speedtest/upload.php",
-    "provider": "Sothis Telecomunicações",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-20086",
     "name": "São Paulo",
     "host": "ooklaspeedtest.fiberbandalarga.net.br.prod.hosts.ooklaserver.net:8080",
@@ -417,6 +407,16 @@
     "provider": "Rakuten Mobile, Inc",
     "country": "Japan",
     "city": "Tokyo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-24640",
+    "name": "London",
+    "host": "sp1.jump.net.uk.prod.hosts.ooklaserver.net:8080",
+    "url": "http://sp1.jump.net.uk:8080/speedtest/upload.php",
+    "provider": "Jump Networks Ltd",
+    "country": "United Kingdom",
+    "city": "London",
     "availability": "candidate"
   },
   {
@@ -1217,16 +1217,6 @@
     "provider": "IPA CyberLab 400G",
     "country": "Japan",
     "city": "Tokyo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-48505",
-    "name": "London",
-    "host": "ookla.idnet.net.prod.hosts.ooklaserver.net:8080",
-    "url": "http://ookla.idnet.net:8080/speedtest/upload.php",
-    "provider": "IDNet",
-    "country": "United Kingdom",
-    "city": "London",
     "availability": "candidate"
   },
   {
@@ -2410,16 +2400,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-73182",
-    "name": "London",
-    "host": "speedtestvol.optinet.co.uk:8080",
-    "url": "http://speedtestvol.optinet.co.uk:8080/speedtest/upload.php",
-    "provider": "Optinet U.K. Ltd",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
     "id": "global-73226",
     "name": "Seoul",
     "host": "seoul.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
@@ -2497,16 +2477,6 @@
     "provider": "STARTNET SP",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-74095",
-    "name": "Batam",
-    "host": "speedtest.hydra.co.id:8080",
-    "url": "http://speedtest.hydra.co.id:8080/speedtest/upload.php",
-    "provider": "PT HYDRA MEDIA INDONESIA",
-    "country": "Indonesia",
-    "city": "Batam",
     "availability": "candidate"
   },
   {
@@ -2807,6 +2777,16 @@
     "provider": "Telnet Indonesia",
     "country": "Indonesia",
     "city": "Batam",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-76486",
+    "name": "São Paulo",
+    "host": "velocidade.maxxinfinitytelecom.com.prod.hosts.ooklaserver.net:8080",
+    "url": "http://velocidade.maxxinfinitytelecom.com:8080/speedtest/upload.php",
+    "provider": "Maxx Infinity",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
