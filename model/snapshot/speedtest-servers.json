@@ -270,16 +270,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-16606",
-    "name": "São Paulo",
-    "host": "teste10ge.pwfibraoptica.com.br:8080",
-    "url": "http://teste10ge.pwfibraoptica.com.br:8080/speedtest/upload.php",
-    "provider": "PW Fibra",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-17058",
     "name": "Osaka",
     "host": "osaka.host.speedtest.net.prod.hosts.ooklaserver.net:8080",
@@ -770,6 +760,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-37540",
+    "name": "London",
+    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
+    "provider": "Syntura Group Ltd",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
     "id": "global-37663",
     "name": "São Paulo",
     "host": "teste.surubiminternet.com.br:8080",
@@ -975,16 +975,6 @@
     "host": "speedtest-eqx-sg1.ixtelecom.net.prod.hosts.ooklaserver.net:8080",
     "url": "http://speedtest-eqx-sg1.ixtelecom.net:8080/speedtest/upload.php",
     "provider": "IX Telecom",
-    "country": "Singapore",
-    "city": "Singapore",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-42688",
-    "name": "Singapore",
-    "host": "speedtest-intl.xl.co.id.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest-intl.xl.co.id:8080/speedtest/upload.php",
-    "provider": "PT XLSMART Telecom Sejahtera",
     "country": "Singapore",
     "city": "Singapore",
     "availability": "candidate"
@@ -1205,6 +1195,16 @@
     "host": "speedtestlon.orbital.net.prod.hosts.ooklaserver.net:8080",
     "url": "http://speedtestlon.orbital.net:8080/speedtest/upload.php",
     "provider": "Orbital Net",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-48434",
+    "name": "London",
+    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
+    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
+    "provider": "Angola Cables",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
@@ -1700,16 +1700,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-60194",
-    "name": "São Paulo",
-    "host": "speedtest-spo.tesatelecom.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest-spo.tesatelecom.com:8080/speedtest/upload.php",
-    "provider": "TESA TELECOM",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-60315",
     "name": "London",
     "host": "uk-lon-tcy-mtn-speedtest-server-01.mtn.com.prod.hosts.ooklaserver.net:8080",
@@ -1907,6 +1897,16 @@
     "provider": "Real World",
     "country": "Australia",
     "city": "Sydney",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-63503",
+    "name": "London",
+    "host": "speedtest.absolutevalidation.com.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest.absolutevalidation.com:8080/speedtest/upload.php",
+    "provider": "Absolute Validation Ltd",
+    "country": "United Kingdom",
+    "city": "London",
     "availability": "candidate"
   },
   {
@@ -2400,6 +2400,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-73182",
+    "name": "London",
+    "host": "speedtestvol.optinet.co.uk:8080",
+    "url": "http://speedtestvol.optinet.co.uk:8080/speedtest/upload.php",
+    "provider": "Optinet U.K. Ltd",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
     "id": "global-73226",
     "name": "Seoul",
     "host": "seoul.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
@@ -2477,6 +2487,16 @@
     "provider": "STARTNET SP",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-74095",
+    "name": "Batam",
+    "host": "speedtest.hydra.co.id:8080",
+    "url": "http://speedtest.hydra.co.id:8080/speedtest/upload.php",
+    "provider": "PT HYDRA MEDIA INDONESIA",
+    "country": "Indonesia",
+    "city": "Batam",
     "availability": "candidate"
   },
   {
@@ -2837,6 +2857,26 @@
     "provider": "Guwin Universal Services LLC",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-77186",
+    "name": "São Paulo",
+    "host": "speedflash.consultoriatechnet.online:8080",
+    "url": "http://speedflash.consultoriatechnet.online:8080/speedtest/upload.php",
+    "provider": "FLASHNET",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-77228",
+    "name": "Sao Paulo",
+    "host": "velocimetro.hackstation.com.br:8080",
+    "url": "http://velocimetro.hackstation.com.br:8080/speedtest/upload.php",
+    "provider": "HACKSTATION NET",
+    "country": "Brazil",
+    "city": "Sao Paulo",
     "availability": "candidate"
   },
   {
