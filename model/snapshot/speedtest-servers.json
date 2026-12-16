@@ -370,6 +370,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-23389",
+    "name": "Bracknell",
+    "host": "speedtest-bracknell.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-bracknell.vodafone.co.uk:8080/speedtest/upload.php",
+    "provider": "Vodafone UK",
+    "country": "United Kingdom",
+    "city": "Bracknell",
+    "availability": "candidate"
+  },
+  {
     "id": "global-23467",
     "name": "Singapore",
     "host": "speedtest-sg.iconpln.net.id.prod.hosts.ooklaserver.net:8080",
@@ -760,16 +770,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-37540",
-    "name": "London",
-    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
-    "provider": "Syntura Group Ltd",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
     "id": "global-37663",
     "name": "São Paulo",
     "host": "teste.surubiminternet.com.br:8080",
@@ -827,16 +827,6 @@
     "provider": "kejoraNET",
     "country": "Indonesia",
     "city": "Batam",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-38867",
-    "name": "London",
-    "host": "speedtest.cadence.net.uk.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.cadence.net.uk:8080/speedtest/upload.php",
-    "provider": "Voneus Limited",
-    "country": "United Kingdom",
-    "city": "London",
     "availability": "candidate"
   },
   {
@@ -1710,6 +1700,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-60194",
+    "name": "São Paulo",
+    "host": "speedtest-spo.tesatelecom.com.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-spo.tesatelecom.com:8080/speedtest/upload.php",
+    "provider": "TESA TELECOM",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-60315",
     "name": "London",
     "host": "uk-lon-tcy-mtn-speedtest-server-01.mtn.com.prod.hosts.ooklaserver.net:8080",
@@ -2400,13 +2400,13 @@
     "availability": "candidate"
   },
   {
-    "id": "global-73182",
-    "name": "London",
-    "host": "speedtestvol.optinet.co.uk:8080",
-    "url": "http://speedtestvol.optinet.co.uk:8080/speedtest/upload.php",
-    "provider": "Optinet U.K. Ltd",
-    "country": "United Kingdom",
-    "city": "London",
+    "id": "global-73226",
+    "name": "Seoul",
+    "host": "seoul.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
+    "url": "http://seoul.speedtest.gslnetworks.com:8080/speedtest/upload.php",
+    "provider": "GSL Networks",
+    "country": "South Korea",
+    "city": "Seoul",
     "availability": "candidate"
   },
   {
@@ -2850,16 +2850,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-77228",
-    "name": "Sao Paulo",
-    "host": "velocimetro.hackstation.com.br:8080",
-    "url": "http://velocimetro.hackstation.com.br:8080/speedtest/upload.php",
-    "provider": "HACKSTATION NET",
-    "country": "Brazil",
-    "city": "Sao Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-77303",
     "name": "Batam",
     "host": "speedtest-btm.mercytech.id.prod.hosts.ooklaserver.net:8080",
@@ -2877,16 +2867,6 @@
     "provider": "Tempest Hosting",
     "country": "United Kingdom",
     "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-77354",
-    "name": "Tokyo",
-    "host": "speedtest.moklav.co.jp:8080",
-    "url": "http://speedtest.moklav.co.jp:8080/speedtest/upload.php",
-    "provider": "MOKLAV GLOBAL GK",
-    "country": "Japan",
-    "city": "Tokyo",
     "availability": "candidate"
   },
   {
