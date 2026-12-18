@@ -350,6 +350,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-21118",
+    "name": "Naha",
+    "host": "speedtest-xg-oki.glbb.ne.jp.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-xg-oki.glbb.ne.jp:8080/speedtest/upload.php",
+    "provider": "GLBB Japan",
+    "country": "Japan",
+    "city": "Naha",
+    "availability": "candidate"
+  },
+  {
     "id": "global-22558",
     "name": "London",
     "host": "speedtestlondon.telecom.mu.prod.hosts.ooklaserver.net:8080",
@@ -745,16 +755,6 @@
     "host": "speedtest-lon.veloxserv.net:8080",
     "url": "http://speedtest-lon.veloxserv.net:8080/speedtest/upload.php",
     "provider": "VeloxServ Communications",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-37540",
-    "name": "London",
-    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
-    "provider": "Syntura Group Ltd",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
@@ -1175,26 +1175,6 @@
     "host": "speedtestlon.orbital.net.prod.hosts.ooklaserver.net:8080",
     "url": "http://speedtestlon.orbital.net:8080/speedtest/upload.php",
     "provider": "Orbital Net",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-48402",
-    "name": "Seoul",
-    "host": "speedtest.kdatacenter.com:8080",
-    "url": "http://speedtest.kdatacenter.com:8080/speedtest/upload.php",
-    "provider": "kdatacenter.com",
-    "country": "South Korea",
-    "city": "Seoul",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-48434",
-    "name": "London",
-    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
-    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
-    "provider": "Angola Cables",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
@@ -1727,16 +1707,6 @@
     "provider": "MTN GlobalConnect Ltd",
     "country": "United Kingdom",
     "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-60324",
-    "name": "Tokyo",
-    "host": "speedtest.ddps.jp.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.ddps.jp:8080/speedtest/upload.php",
-    "provider": "サーバーならDDPS.jp",
-    "country": "Japan",
-    "city": "Tokyo",
     "availability": "candidate"
   },
   {
@@ -2620,6 +2590,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-75351",
+    "name": "Ginowan",
+    "host": "gisho.work.prod.hosts.ooklaserver.net:8080",
+    "url": "http://gisho.work:8080/speedtest/upload.php",
+    "provider": "Gisho Work",
+    "country": "Japan",
+    "city": "Ginowan",
+    "availability": "candidate"
+  },
+  {
     "id": "global-7556",
     "name": "Singapore",
     "host": "sg-speedtest.fast.net.id.prod.hosts.ooklaserver.net:8080",
@@ -2635,16 +2615,6 @@
     "host": "speedsg.genznet.id:8080",
     "url": "http://speedsg.genznet.id:8080/speedtest/upload.php",
     "provider": "GENZNET",
-    "country": "Singapore",
-    "city": "Singapore",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-75634",
-    "name": "Singapore",
-    "host": "speedtest.hostgrap.com:8080",
-    "url": "http://speedtest.hostgrap.com:8080/speedtest/upload.php",
-    "provider": "HostGrap",
     "country": "Singapore",
     "city": "Singapore",
     "availability": "candidate"
@@ -2687,16 +2657,6 @@
     "provider": "SNeT",
     "country": "Indonesia",
     "city": "Batam",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-76057",
-    "name": "Sydney",
-    "host": "speedtest01.syd01.nexthop.net.au.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest01.syd01.nexthop.net.au:8080/speedtest/upload.php",
-    "provider": "Nexthop",
-    "country": "Australia",
-    "city": "Sydney",
     "availability": "candidate"
   },
   {
