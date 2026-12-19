@@ -1,7 +1,7 @@
 {
   "schema": "speedtest.servers/v1",
   "file": "speedtest-servers.json",
-  "count": 289,
-  "sha256": "0d4ada9d1c811305ecd1a6f10e82d720972403bacf0f7be3271556e6085fe0b8",
-  "generated_at": "2026-12-18T09:55:15Z"
+  "count": 292,
+  "sha256": "9ac6900bb1ed72eb826eedf097ad89c4ef0afe106bf3664a7003d13a392a0fd2",
+  "generated_at": "2026-12-19T09:30:04Z"
 }
