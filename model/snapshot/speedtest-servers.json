@@ -1200,13 +1200,13 @@
     "availability": "candidate"
   },
   {
-    "id": "global-48434",
-    "name": "London",
-    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
-    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
-    "provider": "Angola Cables",
-    "country": "United Kingdom",
-    "city": "London",
+    "id": "global-48402",
+    "name": "Seoul",
+    "host": "speedtest.kdatacenter.com:8080",
+    "url": "http://speedtest.kdatacenter.com:8080/speedtest/upload.php",
+    "provider": "kdatacenter.com",
+    "country": "South Korea",
+    "city": "Seoul",
     "availability": "candidate"
   },
   {
@@ -2130,6 +2130,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-68924",
+    "name": "Sydney",
+    "host": "ookla.sy1.neptune.net.au.prod.hosts.ooklaserver.net:8080",
+    "url": "http://ookla.sy1.neptune.net.au:8080/speedtest/upload.php",
+    "provider": "Neptune Internet",
+    "country": "Australia",
+    "city": "Sydney",
+    "availability": "candidate"
+  },
+  {
     "id": "global-69055",
     "name": "London",
     "host": "sp-thn2.wildanet.com.prod.hosts.ooklaserver.net:8080",
@@ -2607,16 +2617,6 @@
     "provider": "Digi UK",
     "country": "United Kingdom",
     "city": "Luton",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-75351",
-    "name": "Ginowan",
-    "host": "gisho.work.prod.hosts.ooklaserver.net:8080",
-    "url": "http://gisho.work:8080/speedtest/upload.php",
-    "provider": "Gisho Work",
-    "country": "Japan",
-    "city": "Ginowan",
     "availability": "candidate"
   },
   {
