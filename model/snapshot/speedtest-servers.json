@@ -770,26 +770,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-37540",
-    "name": "London",
-    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
-    "provider": "Syntura Group Ltd",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-37663",
-    "name": "São Paulo",
-    "host": "teste.surubiminternet.com.br:8080",
-    "url": "http://teste.surubiminternet.com.br:8080/speedtest/upload.php",
-    "provider": "Surubim Internet",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-37721",
     "name": "London",
     "host": "speedtest.brightstar.cloud.prod.hosts.ooklaserver.net:8080",
@@ -2500,26 +2480,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-74095",
-    "name": "Batam",
-    "host": "speedtest.hydra.co.id:8080",
-    "url": "http://speedtest.hydra.co.id:8080/speedtest/upload.php",
-    "provider": "PT HYDRA MEDIA INDONESIA",
-    "country": "Indonesia",
-    "city": "Batam",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-74097",
-    "name": "Batam",
-    "host": "speedtest.binteks.online.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.binteks.online:8080/speedtest/upload.php",
-    "provider": "binteks.id",
-    "country": "Indonesia",
-    "city": "Batam",
-    "availability": "candidate"
-  },
-  {
     "id": "global-74299",
     "name": "São Paulo",
     "host": "speedtest.fibervision.com.br.prod.hosts.ooklaserver.net:8080",
@@ -2620,6 +2580,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-75351",
+    "name": "Ginowan",
+    "host": "gisho.work.prod.hosts.ooklaserver.net:8080",
+    "url": "http://gisho.work:8080/speedtest/upload.php",
+    "provider": "Gisho Work",
+    "country": "Japan",
+    "city": "Ginowan",
+    "availability": "candidate"
+  },
+  {
     "id": "global-7556",
     "name": "Singapore",
     "host": "sg-speedtest.fast.net.id.prod.hosts.ooklaserver.net:8080",
@@ -2717,16 +2687,6 @@
     "provider": "AIXXYCODE.ID",
     "country": "Singapore",
     "city": "Singapore",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-76334",
-    "name": "Batam",
-    "host": "speedtest.proxinet.co.id:8080",
-    "url": "http://speedtest.proxinet.co.id:8080/speedtest/upload.php",
-    "provider": "PT. Proxi Jaringan Nusantara",
-    "country": "Indonesia",
-    "city": "Batam",
     "availability": "candidate"
   },
   {
@@ -2850,6 +2810,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-77186",
+    "name": "São Paulo",
+    "host": "speedflash.consultoriatechnet.online:8080",
+    "url": "http://speedflash.consultoriatechnet.online:8080/speedtest/upload.php",
+    "provider": "FLASHNET",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-77303",
     "name": "Batam",
     "host": "speedtest-btm.mercytech.id.prod.hosts.ooklaserver.net:8080",
@@ -2867,16 +2837,6 @@
     "provider": "Tempest Hosting",
     "country": "United Kingdom",
     "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-77354",
-    "name": "Tokyo",
-    "host": "speedtest.moklav.co.jp:8080",
-    "url": "http://speedtest.moklav.co.jp:8080/speedtest/upload.php",
-    "provider": "MOKLAV GLOBAL GK",
-    "country": "Japan",
-    "city": "Tokyo",
     "availability": "candidate"
   },
   {
