@@ -240,16 +240,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-15047",
-    "name": "Tokyo",
-    "host": "speed.open.ad.jp.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speed.open.ad.jp:8080/speedtest/upload.php",
-    "provider": "OPEN Project (via 20G SINET)",
-    "country": "Japan",
-    "city": "Tokyo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-15132",
     "name": "Sydney",
     "host": "speed.syd.aussiebroadband.com.au.prod.hosts.ooklaserver.net:8080",
@@ -350,6 +340,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-21118",
+    "name": "Naha",
+    "host": "speedtest-xg-oki.glbb.ne.jp.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-xg-oki.glbb.ne.jp:8080/speedtest/upload.php",
+    "provider": "GLBB Japan",
+    "country": "Japan",
+    "city": "Naha",
+    "availability": "candidate"
+  },
+  {
     "id": "global-22558",
     "name": "London",
     "host": "speedtestlondon.telecom.mu.prod.hosts.ooklaserver.net:8080",
@@ -367,16 +367,6 @@
     "provider": "Yes Fibra Telecom",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-23389",
-    "name": "Bracknell",
-    "host": "speedtest-bracknell.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest-bracknell.vodafone.co.uk:8080/speedtest/upload.php",
-    "provider": "Vodafone UK",
-    "country": "United Kingdom",
-    "city": "Bracknell",
     "availability": "candidate"
   },
   {
@@ -515,16 +505,6 @@
     "host": "spt-sao1.edgeuno.com:8080",
     "url": "http://spt-sao1.edgeuno.com:8080/speedtest/upload.php",
     "provider": "EdgeUno",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-29769",
-    "name": "São Paulo",
-    "host": "speedtest.iranettelecom.com.br:8080",
-    "url": "http://speedtest.iranettelecom.com.br:8080/speedtest/upload.php",
-    "provider": "IRANET TELECOM",
     "country": "Brazil",
     "city": "São Paulo",
     "availability": "candidate"
@@ -690,16 +670,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-34967",
-    "name": "Sydney",
-    "host": "nsw.speedtest.leaptel.com.au.prod.hosts.ooklaserver.net:8080",
-    "url": "http://nsw.speedtest.leaptel.com.au:8080/speedtest/upload.php",
-    "provider": "Leaptel",
-    "country": "Australia",
-    "city": "Sydney",
-    "availability": "candidate"
-  },
-  {
     "id": "global-35057",
     "name": "London",
     "host": "lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net:8080",
@@ -767,6 +737,26 @@
     "provider": "VeloxServ Communications",
     "country": "United Kingdom",
     "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-37540",
+    "name": "London",
+    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
+    "provider": "Syntura Group Ltd",
+    "country": "United Kingdom",
+    "city": "London",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-37663",
+    "name": "São Paulo",
+    "host": "teste.surubiminternet.com.br:8080",
+    "url": "http://teste.surubiminternet.com.br:8080/speedtest/upload.php",
+    "provider": "Surubim Internet",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1837,16 +1827,6 @@
     "provider": "Conectiva Telecom",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-62770",
-    "name": "Batam",
-    "host": "speedtest.iplus.net.id:8080",
-    "url": "http://speedtest.iplus.net.id:8080/speedtest/upload.php",
-    "provider": "Iplus",
-    "country": "Indonesia",
-    "city": "Batam",
     "availability": "candidate"
   },
   {
