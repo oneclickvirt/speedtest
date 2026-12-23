@@ -220,16 +220,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-14623",
-    "name": "Bunkyo",
-    "host": "speed.coe.ad.jp.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speed.coe.ad.jp:8080/speedtest/upload.php",
-    "provider": "IPA CyberLab",
-    "country": "Japan",
-    "city": "Bunkyo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-14679",
     "name": "London",
     "host": "speedlon.hyperoptic.com:8080",
@@ -540,6 +530,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-30852",
+    "name": "Kunshan",
+    "host": "speedtest.dukekunshan.edu.cn:8080",
+    "url": "http://speedtest.dukekunshan.edu.cn:8080/speedtest/upload.php",
+    "provider": "Duke Kunshan University",
+    "country": "China",
+    "city": "Kunshan",
+    "availability": "candidate"
+  },
+  {
     "id": "global-31171",
     "name": "Watford",
     "host": "speedtest-watford.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
@@ -670,6 +670,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-34967",
+    "name": "Sydney",
+    "host": "nsw.speedtest.leaptel.com.au.prod.hosts.ooklaserver.net:8080",
+    "url": "http://nsw.speedtest.leaptel.com.au:8080/speedtest/upload.php",
+    "provider": "Leaptel",
+    "country": "Australia",
+    "city": "Sydney",
+    "availability": "candidate"
+  },
+  {
     "id": "global-35057",
     "name": "London",
     "host": "lon.speedtest.clouvider.net.prod.hosts.ooklaserver.net:8080",
@@ -735,16 +745,6 @@
     "host": "speedtest-lon.veloxserv.net:8080",
     "url": "http://speedtest-lon.veloxserv.net:8080/speedtest/upload.php",
     "provider": "VeloxServ Communications",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-37540",
-    "name": "London",
-    "host": "speedtest.thn.uk.syntura.io.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.thn.uk.syntura.io:8080/speedtest/upload.php",
-    "provider": "Syntura Group Ltd",
     "country": "United Kingdom",
     "city": "London",
     "availability": "candidate"
@@ -1760,16 +1760,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-61629",
-    "name": "São Paulo",
-    "host": "speedtest.lffibra.com.br:8080",
-    "url": "http://speedtest.lffibra.com.br:8080/speedtest/upload.php",
-    "provider": "LF TELECOM",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-61693",
     "name": "Batam",
     "host": "speedtest.bth.palapa.net.id.prod.hosts.ooklaserver.net:8080",
@@ -1827,6 +1817,16 @@
     "provider": "Conectiva Telecom",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-62770",
+    "name": "Batam",
+    "host": "speedtest.iplus.net.id:8080",
+    "url": "http://speedtest.iplus.net.id:8080/speedtest/upload.php",
+    "provider": "Iplus",
+    "country": "Indonesia",
+    "city": "Batam",
     "availability": "candidate"
   },
   {
@@ -2797,6 +2797,16 @@
     "provider": "FLASHNET",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-77228",
+    "name": "Sao Paulo",
+    "host": "velocimetro.hackstation.com.br:8080",
+    "url": "http://velocimetro.hackstation.com.br:8080/speedtest/upload.php",
+    "provider": "HACKSTATION NET",
+    "country": "Brazil",
+    "city": "Sao Paulo",
     "availability": "candidate"
   },
   {
