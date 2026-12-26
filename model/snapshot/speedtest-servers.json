@@ -360,16 +360,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-23389",
-    "name": "Bracknell",
-    "host": "speedtest-bracknell.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest-bracknell.vodafone.co.uk:8080/speedtest/upload.php",
-    "provider": "Vodafone UK",
-    "country": "United Kingdom",
-    "city": "Bracknell",
-    "availability": "candidate"
-  },
-  {
     "id": "global-23467",
     "name": "Singapore",
     "host": "speedtest-sg.iconpln.net.id.prod.hosts.ooklaserver.net:8080",
@@ -560,6 +550,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-31171",
+    "name": "Watford",
+    "host": "speedtest-watford.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-watford.vodafone.co.uk:8080/speedtest/upload.php",
+    "provider": "Vodafone UK",
+    "country": "United Kingdom",
+    "city": "Watford",
+    "availability": "candidate"
+  },
+  {
     "id": "global-31180",
     "name": "Singapore",
     "host": "sp1.campanaworks.com.prod.hosts.ooklaserver.net:8080",
@@ -727,6 +727,16 @@
     "provider": "GigaComm Pty Ltd",
     "country": "Australia",
     "city": "Sydney",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-36386",
+    "name": "São Paulo",
+    "host": "spetstspo03.timbrasil.com.br:8080",
+    "url": "http://spetstspo03.timbrasil.com.br:8080/speedtest/upload.php",
+    "provider": "TIM Brasil",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1190,13 +1200,13 @@
     "availability": "candidate"
   },
   {
-    "id": "global-48434",
-    "name": "London",
-    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
-    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
-    "provider": "Angola Cables",
-    "country": "United Kingdom",
-    "city": "London",
+    "id": "global-48402",
+    "name": "Seoul",
+    "host": "speedtest.kdatacenter.com:8080",
+    "url": "http://speedtest.kdatacenter.com:8080/speedtest/upload.php",
+    "provider": "kdatacenter.com",
+    "country": "South Korea",
+    "city": "Seoul",
     "availability": "candidate"
   },
   {
@@ -1247,6 +1257,16 @@
     "provider": "OneProvider",
     "country": "Japan",
     "city": "Tokyo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-49521",
+    "name": "São Paulo",
+    "host": "velocidade.connectlinksp.com.br:8080",
+    "url": "http://velocidade.connectlinksp.com.br:8080/speedtest/upload.php",
+    "provider": "Connect Link Tech",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1327,16 +1347,6 @@
     "provider": "KF Telecom",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-52293",
-    "name": "Batam",
-    "host": "speedtest15.lintas.net.id.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest15.lintas.net.id:8080/speedtest/upload.php",
-    "provider": "PT Lintas Jaringan Nusantara",
-    "country": "Indonesia",
-    "city": "Batam",
     "availability": "candidate"
   },
   {
@@ -1697,16 +1707,6 @@
     "provider": "Connect Fibre",
     "country": "United Kingdom",
     "city": "Slough",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-60041",
-    "name": "São Paulo",
-    "host": "speed.freelifeconect.com.br:8080",
-    "url": "http://speed.freelifeconect.com.br:8080/speedtest/upload.php",
-    "provider": "Free Life Conect",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -2140,26 +2140,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-69121",
-    "name": "São Paulo",
-    "host": "speed.inetk.com.br:8080",
-    "url": "http://speed.inetk.com.br:8080/speedtest/upload.php",
-    "provider": "INETX",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-69575",
-    "name": "Tokyo",
-    "host": "ty-bgp-speedtest.nearoute.io.prod.hosts.ooklaserver.net:8080",
-    "url": "http://ty-bgp-speedtest.nearoute.io:8080/speedtest/upload.php",
-    "provider": "Nearoute Limited",
-    "country": "Japan",
-    "city": "Tokyo",
-    "availability": "candidate"
-  },
-  {
     "id": "global-69764",
     "name": "Singapore",
     "host": "sg.st.spacecore.pro.prod.hosts.ooklaserver.net:8080",
@@ -2400,16 +2380,6 @@
     "availability": "candidate"
   },
   {
-    "id": "global-73182",
-    "name": "London",
-    "host": "speedtestvol.optinet.co.uk:8080",
-    "url": "http://speedtestvol.optinet.co.uk:8080/speedtest/upload.php",
-    "provider": "Optinet U.K. Ltd",
-    "country": "United Kingdom",
-    "city": "London",
-    "availability": "candidate"
-  },
-  {
     "id": "global-73226",
     "name": "Seoul",
     "host": "seoul.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net:8080",
@@ -2490,6 +2460,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-74097",
+    "name": "Batam",
+    "host": "speedtest.binteks.online.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest.binteks.online:8080/speedtest/upload.php",
+    "provider": "binteks.id",
+    "country": "Indonesia",
+    "city": "Batam",
+    "availability": "candidate"
+  },
+  {
     "id": "global-74299",
     "name": "São Paulo",
     "host": "speedtest.fibervision.com.br.prod.hosts.ooklaserver.net:8080",
@@ -2515,16 +2495,6 @@
     "host": "speedtest.dilife.net.br:8080",
     "url": "http://speedtest.dilife.net.br:8080/speedtest/upload.php",
     "provider": "DiLife Fibra",
-    "country": "Brazil",
-    "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-74986",
-    "name": "São Paulo",
-    "host": "speedtest.eaitelecom.com.br.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.eaitelecom.com.br:8080/speedtest/upload.php",
-    "provider": "EAÍ TELECOMUNICAÇÕES LTDA",
     "country": "Brazil",
     "city": "São Paulo",
     "availability": "candidate"
@@ -2610,6 +2580,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-75608",
+    "name": "São Paulo",
+    "host": "speed.globaltel.com.br:8080",
+    "url": "http://speed.globaltel.com.br:8080/speedtest/upload.php",
+    "provider": "GLOBALTEL",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-75622",
     "name": "Singapore",
     "host": "speedsg.genznet.id:8080",
@@ -2617,16 +2597,6 @@
     "provider": "GENZNET",
     "country": "Singapore",
     "city": "Singapore",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-75787",
-    "name": "São Paulo",
-    "host": "speed.creativetelecom.com.br:8080",
-    "url": "http://speed.creativetelecom.com.br:8080/speedtest/upload.php",
-    "provider": "Creative Telecom",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -2827,6 +2797,16 @@
     "provider": "FLASHNET",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-77228",
+    "name": "Sao Paulo",
+    "host": "velocimetro.hackstation.com.br:8080",
+    "url": "http://velocimetro.hackstation.com.br:8080/speedtest/upload.php",
+    "provider": "HACKSTATION NET",
+    "country": "Brazil",
+    "city": "Sao Paulo",
     "availability": "candidate"
   },
   {
