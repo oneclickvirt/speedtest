@@ -1,152 +1,402 @@
 [
   {
-    "id": "16204",
-    "name": "Suzhou",
-    "host": "speedtest.jsqiuying.com:8080",
-    "url": "http://speedtest.jsqiuying.com:8080/speedtest/upload.php",
-    "provider": "CM",
-    "country": "China",
-    "city": "Suzhou",
-    "availability": "candidate"
-  },
-  {
-    "id": "17634",
-    "name": "Fujian",
-    "host": "csfw.fj.chinamobile.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://csfw.fj.chinamobile.com:8080/speedtest/upload.php",
-    "provider": "CM",
-    "country": "China",
-    "city": "Fuzhou",
-    "availability": "candidate"
-  },
-  {
-    "id": "24447",
-    "name": "Shanghai",
-    "host": "mobile.shunicomtest.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://mobile.shunicomtest.com:8080/speedtest/upload.php",
-    "provider": "CU",
-    "country": "China",
+    "id": "1986",
+    "name": "1986",
+    "host": "speedtest1.online.sh.cn:8080",
+    "provider": "CT",
     "city": "Shanghai",
     "availability": "candidate"
   },
   {
-    "id": "25858",
-    "name": "Beijing",
-    "host": "speedtest.bmcc.com.cn.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.bmcc.com.cn:8080/speedtest/upload.php",
+    "id": "2034",
+    "name": "2034",
+    "host": "36.250.1.90:8080",
+    "provider": "CU",
+    "city": "Fuzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "403958",
+    "name": "403958",
+    "host": "5g.shunicomtest.com:8080",
+    "provider": "CU",
+    "city": "Shanghai",
+    "availability": "candidate"
+  },
+  {
+    "id": "407806",
+    "name": "407806",
+    "host": "5g.shunicomtest.com.prod.hosts.ooklaserver.net:8080",
     "provider": "CM",
-    "country": "China",
-    "city": "Beijing",
+    "city": "Hangzhou",
     "availability": "candidate"
   },
   {
-    "id": "30852",
-    "name": "Kunshan",
-    "host": "speedtest.dukekunshan.edu.cn:8080",
-    "url": "http://speedtest.dukekunshan.edu.cn:8080/speedtest/upload.php",
-    "provider": "CE",
-    "country": "China",
-    "city": "Kunshan",
-    "availability": "candidate"
-  },
-  {
-    "id": "36663",
-    "name": "Zhenjiang",
-    "host": "5gzhenjiang.speedtest.jsinfo.net.prod.hosts.ooklaserver.net:8080",
-    "url": "http://5gzhenjiang.speedtest.jsinfo.net:8080/speedtest/upload.php",
+    "id": "408038",
+    "name": "408038",
+    "host": "vipspeedtest8.wuhan.net.cn:8080",
     "provider": "CT",
-    "country": "China",
-    "city": "ZhenJ",
+    "city": "Wuhan",
     "availability": "candidate"
   },
   {
-    "id": "37695",
-    "name": "Hong Kong",
-    "host": "cugspeed.chinaunicomglobal.com:8080",
-    "url": "https://cugspeed.chinaunicomglobal.com:8080/speedtest/upload.php",
-    "provider": "CU",
-    "country": "Hong Kong",
-    "city": "HongKong",
-    "availability": "candidate"
-  },
-  {
-    "id": "43752",
-    "name": "Beijing",
-    "host": "beijing.unicomtest.com:8080",
-    "url": "http://beijing.unicomtest.com:8080/speedtest/upload.php",
-    "provider": "CU",
-    "country": "China",
-    "city": "Beijing",
-    "availability": "candidate"
-  },
-  {
-    "id": "4575",
-    "name": "Chengdu",
-    "host": "speedtest1.sc.chinamobile.com:8080",
-    "url": "http://speedtest1.sc.chinamobile.com:8080/speedtest/upload.php",
-    "provider": "CM",
-    "country": "China",
+    "id": "408042",
+    "name": "408042",
+    "host": "speedtest1.sc.189.cn.prod.hosts.ooklaserver.net:8080",
+    "provider": "CT",
     "city": "Chengdu",
     "availability": "candidate"
   },
   {
-    "id": "5396",
-    "name": "Suzhou",
-    "host": "4gsuzhou1.speedtest.jsinfo.net.prod.hosts.ooklaserver.net:8080",
-    "url": "http://4gsuzhou1.speedtest.jsinfo.net:8080/speedtest/upload.php",
+    "id": "408202",
+    "name": "408202",
+    "host": "node-219-150-218-123.speedtest.cn:51090",
     "provider": "CT",
-    "country": "China",
+    "city": "Xinxiang",
+    "availability": "candidate"
+  },
+  {
+    "id": "411622",
+    "name": "411622",
+    "host": "speedtest1.sc.189.cn:8080",
+    "provider": "CT",
+    "city": "Chengdu",
+    "availability": "candidate"
+  },
+  {
+    "id": "412074",
+    "name": "412074",
+    "host": "4gsuzhou1.speedtest.jsinfo.net.prod.hosts.ooklaserver.net:8080",
+    "provider": "CT",
     "city": "Suzhou",
     "availability": "candidate"
   },
   {
-    "id": "54312",
-    "name": "Hangzhou",
-    "host": "speedtest.139play.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest.139play.com:8080/speedtest/upload.php",
+    "id": "412751",
+    "name": "412751",
+    "host": "node-218-25-6-190.speedtest.cn:51090",
+    "provider": "CU",
+    "city": "Shenyang",
+    "availability": "candidate"
+  },
+  {
+    "id": "413712",
+    "name": "413712",
+    "host": "5gzhenjiang.speedtest.jsinfo.net.prod.hosts.ooklaserver.net:8080",
+    "provider": "CT",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "414017",
+    "name": "414017",
+    "host": "speedtest1.sc.chinamobile.com:8080",
     "provider": "CM",
-    "country": "China",
+    "city": "Chengdu",
+    "availability": "candidate"
+  },
+  {
+    "id": "414947",
+    "name": "414947",
+    "host": "5gzhenjiang.speedtest.jsinfo.net:8080",
+    "provider": "CT",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "414970",
+    "name": "414970",
+    "host": "beijing.unicomtest.com.prod.hosts.ooklaserver.net:8080",
+    "provider": "CU",
+    "city": "Beijing",
+    "availability": "candidate"
+  },
+  {
+    "id": "415060",
+    "name": "415060",
+    "host": "beijing.unicomtest.com:8080",
+    "provider": "CU",
+    "city": "Beijing",
+    "availability": "candidate"
+  },
+  {
+    "id": "415111",
+    "name": "415111",
+    "host": "node-183-213-92-194.speedtest.cn:51090",
+    "provider": "CM",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "415112",
+    "name": "415112",
+    "host": "node-183-213-92-198.speedtest.cn:51090",
+    "provider": "CM",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "415123",
+    "name": "415123",
+    "host": "node-218-26-162-114.speedtest.cn:51090",
+    "provider": "CU",
+    "city": "Taiyuan",
+    "availability": "candidate"
+  },
+  {
+    "id": "424509",
+    "name": "424509",
+    "host": "4gsuzhou1.speedtest.jsinfo.net:8080",
+    "provider": "CT",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "425258",
+    "name": "425258",
+    "host": "speedtest3.online.tj.cn:8080",
+    "provider": "CU",
+    "city": "Tianjin",
+    "availability": "candidate"
+  },
+  {
+    "id": "427880",
+    "name": "427880",
+    "host": "5gnanjing.speedtest.jsinfo.net:8080",
+    "provider": "CT",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "429180",
+    "name": "429180",
+    "host": "speedtest.139play.com.prod.hosts.ooklaserver.net:8080",
+    "provider": "CM",
     "city": "Hangzhou",
     "availability": "candidate"
   },
   {
-    "id": "59386",
-    "name": "HangZhou",
+    "id": "429238",
+    "name": "429238",
+    "host": "node-58-49-35-34.speedtest.cn:51090",
+    "provider": "CT",
+    "city": "Wuhan",
+    "availability": "candidate"
+  },
+  {
+    "id": "429244",
+    "name": "429244",
+    "host": "node-59-175-206-86.speedtest.cn:51090",
+    "provider": "CT",
+    "city": "Wuhan",
+    "availability": "candidate"
+  },
+  {
+    "id": "429248",
+    "name": "429248",
+    "host": "speedtest.139play.com:8080",
+    "provider": "CM",
+    "city": "Hangzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "429697",
+    "name": "429697",
     "host": "cesu-hz.zjtelecom.com.cn.prod.hosts.ooklaserver.net:8080",
-    "url": "http://cesu-hz.zjtelecom.com.cn:8080/speedtest/upload.php",
     "provider": "CT",
-    "country": "China",
     "city": "Hangzhou",
     "availability": "candidate"
   },
   {
-    "id": "59387",
-    "name": "NingBo",
+    "id": "429723",
+    "name": "429723",
     "host": "cesu-nb.zjtelecom.com.cn.prod.hosts.ooklaserver.net:8080",
-    "url": "http://cesu-nb.zjtelecom.com.cn:8080/speedtest/upload.php",
     "provider": "CT",
-    "country": "China",
     "city": "Ningbo",
     "availability": "candidate"
   },
   {
-    "id": "60584",
-    "name": "ShenZhen",
-    "host": "speedtest1.dpdfsd.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest1.dpdfsd.com:8080/speedtest/upload.php",
-    "provider": "CM",
-    "country": "China",
-    "city": "Shenzhen",
+    "id": "429734",
+    "name": "429734",
+    "host": "5g.shunicomtest.com.prod.hosts.ooklaserver.net:8088",
+    "provider": "CU",
+    "city": "Shanghai",
     "availability": "candidate"
   },
   {
-    "id": "60794",
-    "name": "Guangzhou",
-    "host": "speedtest2.dpdfsd.com.prod.hosts.ooklaserver.net:8080",
-    "url": "http://speedtest2.dpdfsd.com:8080/speedtest/upload.php",
+    "id": "429738",
+    "name": "429738",
+    "host": "node-117-91-186-195.speedtest.cn:51090",
+    "provider": "CT",
+    "city": "Yangzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "429753",
+    "name": "429753",
+    "host": "hntelecom5g.cn:8080",
+    "provider": "CT",
+    "city": "Changsha",
+    "availability": "candidate"
+  },
+  {
+    "id": "429766",
+    "name": "429766",
+    "host": "node-124-93-198-18.speedtest.cn:51090",
+    "provider": "CU",
+    "city": "Dalian",
+    "availability": "candidate"
+  },
+  {
+    "id": "429798",
+    "name": "429798",
+    "host": "cesu-hz.zjtelecom.com.cn:8080",
+    "provider": "CT",
+    "city": "Hangzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "429799",
+    "name": "429799",
+    "host": "cesu-nb.zjtelecom.com.cn:8080",
+    "provider": "CT",
+    "city": "Ningbo",
+    "availability": "candidate"
+  },
+  {
+    "id": "430027",
+    "name": "430027",
+    "host": "node-125-76-88-10.speedtest.cn:51090",
+    "provider": "CT",
+    "city": "Lanzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "430051",
+    "name": "430051",
+    "host": "node-36-250-1-90.speedtest.cn:51090",
+    "provider": "CU",
+    "city": "Fuzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "430054",
+    "name": "430054",
+    "host": "cuscspeed.169ol.com.prod.hosts.ooklaserver.net:8080",
+    "provider": "CU",
+    "city": "Chengdu",
+    "availability": "candidate"
+  },
+  {
+    "id": "430074",
+    "name": "430074",
+    "host": "node-124-160-78-98.speedtest.cn:51090",
+    "provider": "CU",
+    "city": "Hangzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "430077",
+    "name": "430077",
+    "host": "mycuspeed.169ol.com:8080",
+    "provider": "CU",
+    "city": "Mianyang",
+    "availability": "candidate"
+  },
+  {
+    "id": "433255",
+    "name": "433255",
+    "host": "node-221-10-136-162.speedtest.cn:51090",
+    "provider": "CU",
+    "city": "Nanchong",
+    "availability": "candidate"
+  },
+  {
+    "id": "433312",
+    "name": "433312",
+    "host": "5g.shunicomtest.com:8088",
+    "provider": "CU",
+    "city": "Shanghai",
+    "availability": "candidate"
+  },
+  {
+    "id": "433577",
+    "name": "433577",
+    "host": "cuscspeed.169ol.com:8080",
+    "provider": "CU",
+    "city": "Chengdu",
+    "availability": "candidate"
+  },
+  {
+    "id": "433579",
+    "name": "433579",
+    "host": "speedtest.jsqiuying.com:8080",
     "provider": "CM",
-    "country": "China",
-    "city": "GuangZh",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "433652",
+    "name": "433652",
+    "host": "csfw.fj.chinamobile.com:8080",
+    "provider": "CM",
+    "city": "Fuzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "433654",
+    "name": "433654",
+    "host": "speedtest.jsqiuying.com.prod.hosts.ooklaserver.net:8080",
+    "provider": "CM",
+    "city": "Nanjing",
+    "availability": "candidate"
+  },
+  {
+    "id": "433656",
+    "name": "433656",
+    "host": "csfw.fj.chinamobile.com.prod.hosts.ooklaserver.net:8080",
+    "provider": "CM",
+    "city": "Fuzhou",
+    "availability": "candidate"
+  },
+  {
+    "id": "433663",
+    "name": "433663",
+    "host": "node-112-45-112-83.speedtest.cn:51090",
+    "provider": "CM",
+    "city": "Chengdu",
+    "availability": "candidate"
+  },
+  {
+    "id": "433666",
+    "name": "433666",
+    "host": "mycuspeed.169ol.com.prod.hosts.ooklaserver.net:8080",
+    "provider": "CU",
+    "city": "Mianyang",
+    "availability": "candidate"
+  },
+  {
+    "id": "433670",
+    "name": "433670",
+    "host": "server-24447.prod.hosts.ooklaserver.net:8080",
+    "provider": "CU",
+    "city": "Shanghai",
+    "availability": "candidate"
+  },
+  {
+    "id": "433671",
+    "name": "433671",
+    "host": "mobile.shunicomtest.com:8080",
+    "provider": "CU",
+    "city": "Shanghai",
+    "availability": "candidate"
+  },
+  {
+    "id": "433672",
+    "name": "433672",
+    "host": "mobile.shunicomtest.com.prod.hosts.ooklaserver.net:8080",
+    "provider": "CU",
+    "city": "Shanghai",
     "availability": "candidate"
   },
   {
@@ -290,6 +540,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-18475",
+    "name": "Keelung",
+    "host": "klv3-1.speedtest.idv.tw:8080",
+    "url": "http://klv3-1.speedtest.idv.tw:8080/speedtest/upload.php",
+    "provider": "Chief Telecom",
+    "country": "Taiwan",
+    "city": "Keelung",
+    "availability": "candidate"
+  },
+  {
     "id": "global-18713",
     "name": "Chatswood",
     "host": "cha1.speedtest.telstra.net:8080",
@@ -357,6 +617,16 @@
     "provider": "Yes Fibra Telecom",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-23389",
+    "name": "Bracknell",
+    "host": "speedtest-bracknell.vodafone.co.uk.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest-bracknell.vodafone.co.uk:8080/speedtest/upload.php",
+    "provider": "Vodafone UK",
+    "country": "United Kingdom",
+    "city": "Bracknell",
     "availability": "candidate"
   },
   {
@@ -727,16 +997,6 @@
     "provider": "GigaComm Pty Ltd",
     "country": "Australia",
     "city": "Sydney",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-36386",
-    "name": "São Paulo",
-    "host": "spetstspo03.timbrasil.com.br:8080",
-    "url": "http://spetstspo03.timbrasil.com.br:8080/speedtest/upload.php",
-    "provider": "TIM Brasil",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1200,13 +1460,13 @@
     "availability": "candidate"
   },
   {
-    "id": "global-48402",
-    "name": "Seoul",
-    "host": "speedtest.kdatacenter.com:8080",
-    "url": "http://speedtest.kdatacenter.com:8080/speedtest/upload.php",
-    "provider": "kdatacenter.com",
-    "country": "South Korea",
-    "city": "Seoul",
+    "id": "global-48434",
+    "name": "London",
+    "host": "londres.speedtest.angolacables.co.ao.prod.hosts.ooklaserver.net:8080",
+    "url": "http://londres.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
+    "provider": "Angola Cables",
+    "country": "United Kingdom",
+    "city": "London",
     "availability": "candidate"
   },
   {
@@ -1257,16 +1517,6 @@
     "provider": "OneProvider",
     "country": "Japan",
     "city": "Tokyo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-49521",
-    "name": "São Paulo",
-    "host": "velocidade.connectlinksp.com.br:8080",
-    "url": "http://velocidade.connectlinksp.com.br:8080/speedtest/upload.php",
-    "provider": "Connect Link Tech",
-    "country": "Brazil",
-    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -1347,6 +1597,16 @@
     "provider": "KF Telecom",
     "country": "Brazil",
     "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-52293",
+    "name": "Batam",
+    "host": "speedtest15.lintas.net.id.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest15.lintas.net.id:8080/speedtest/upload.php",
+    "provider": "PT Lintas Jaringan Nusantara",
+    "country": "Indonesia",
+    "city": "Batam",
     "availability": "candidate"
   },
   {
@@ -2140,6 +2400,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-69121",
+    "name": "São Paulo",
+    "host": "speed.inetk.com.br:8080",
+    "url": "http://speed.inetk.com.br:8080/speedtest/upload.php",
+    "provider": "INETX",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-69764",
     "name": "Singapore",
     "host": "sg.st.spacecore.pro.prod.hosts.ooklaserver.net:8080",
@@ -2500,6 +2770,16 @@
     "availability": "candidate"
   },
   {
+    "id": "global-74986",
+    "name": "São Paulo",
+    "host": "speedtest.eaitelecom.com.br.prod.hosts.ooklaserver.net:8080",
+    "url": "http://speedtest.eaitelecom.com.br:8080/speedtest/upload.php",
+    "provider": "EAÍ TELECOMUNICAÇÕES LTDA",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "availability": "candidate"
+  },
+  {
     "id": "global-75045",
     "name": "Tokyo",
     "host": "tok1.host.speedtest.net.prod.hosts.ooklaserver.net:8080",
@@ -2597,6 +2877,16 @@
     "provider": "GENZNET",
     "country": "Singapore",
     "city": "Singapore",
+    "availability": "candidate"
+  },
+  {
+    "id": "global-75787",
+    "name": "São Paulo",
+    "host": "speed.creativetelecom.com.br:8080",
+    "url": "http://speed.creativetelecom.com.br:8080/speedtest/upload.php",
+    "provider": "Creative Telecom",
+    "country": "Brazil",
+    "city": "São Paulo",
     "availability": "candidate"
   },
   {
@@ -2797,16 +3087,6 @@
     "provider": "FLASHNET",
     "country": "Brazil",
     "city": "São Paulo",
-    "availability": "candidate"
-  },
-  {
-    "id": "global-77228",
-    "name": "Sao Paulo",
-    "host": "velocimetro.hackstation.com.br:8080",
-    "url": "http://velocimetro.hackstation.com.br:8080/speedtest/upload.php",
-    "provider": "HACKSTATION NET",
-    "country": "Brazil",
-    "city": "Sao Paulo",
     "availability": "candidate"
   },
   {
